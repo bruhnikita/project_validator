@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отчет валидации проекта</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .header { text-align: center; margin-bottom: 30px; }
+        .status { font-size: 24px; font-weight: bold; padding: 10px; border-radius: 5px; margin: 10px 0; }
+        .status.pass { background: #d4edda; color: #155724; }
+        .status.fail { background: #f8d7da; color: #721c24; }
+        .stats { display: flex; justify-content: space-around; margin: 20px 0; }
+        .stat-box { background: #e9ecef; padding: 15px; border-radius: 5px; text-align: center; flex: 1; margin: 0 10px; }
+        .stat-number { font-size: 28px; font-weight: bold; }
+        .errors, .warnings { margin: 20px 0; }
+        .error-item { background: #f8d7da; padding: 10px; margin: 5px 0; border-left: 4px solid #dc3545; }
+        .warning-item { background: #fff3cd; padding: 10px; margin: 5px 0; border-left: 4px solid #ffc107; }
+        h2 { color: #333; border-bottom: 2px solid #ddd; padding-bottom: 5px; }
+        .timestamp { color: #666; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📋 Отчет валидации проекта</h1>
+            <p class="timestamp">Проект: example_project</p>
+            <p class="timestamp">Дата проверки: 2025-12-14 18:40:20</p>
+            <p class="timestamp">Время выполнения: 0.01 сек</p>
+            <div class="status fail">
+                ❌ FAIL
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-number">5</div>
+                <div>Всего проверок</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" style="color: #dc3545;">23</div>
+                <div>Ошибок</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" style="color: #ffc107;">4</div>
+                <div>Предупреждений</div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-number">5</div>
+                <div>Проверено файлов</div>
+            </div>
+        </div>
+        
+        <div class="errors">
+            <h2>❌ Ошибки (23)</h2>
+            <div class="error-item">HTML: index.html:13: Возможно незакрытый тег li</div><div class="error-item">HTML: index.html:16: Возможно незакрытый тег header</div><div class="error-item">HTML: index.html:18: Возможно незакрытый тег nav</div><div class="error-item">HTML: index.html:19: Возможно незакрытый тег ul</div><div class="error-item">HTML: index.html:28: Возможно незакрытый тег section</div><div class="error-item">HTML: index.html:31: Возможно незакрытый тег div</div><div class="error-item">HTML: index.html:32: Возможно незакрытый тег p</div><div class="error-item">HTML: index.html:39: Возможно незакрытый тег footer</div><div class="error-item">HTML: validator.html:25: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:26: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:31: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:36: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:37: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:41: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:45: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:49: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:55: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:60: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:62: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:67: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:70: Возможно незакрытый тег div</div><div class="error-item">HTML: validator.html:76: Возможно незакрытый тег div</div><div class="error-item">JS: C:\projects\1\example_project\js\main.js:3: Найден console.log() (допустим только в debug.js)</div>
+        </div>
+        
+        <div class="warnings">
+            <h2>⚠️ Предупреждения (4)</h2>
+            <div class="warning-item">CSS: C:\projects\1\example_project\css\style.css: Возможно неиспользуемый селектор: font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+#main-header</div><div class="warning-item">CSS: C:\projects\1\example_project\css\style.css: Возможно неиспользуемый селектор: padding: 2rem;
+}
+
+.btn-primary</div><div class="warning-item">CSS: C:\projects\1\example_project\css\style.css: Возможно неиспользуемый селектор: background: #f0f0f0;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+.unused-class</div><div class="warning-item">CSS: C:\projects\1\example_project\css\style.css: Возможно неиспользуемый селектор: color: red;
+}
+
+#unused-id</div>
+        </div>
+    </div>
+</body>
+</html>
